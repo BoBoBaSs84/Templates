@@ -1,6 +1,5 @@
-﻿using BB84.SourceGenerators.Attributes;
-
-using DomainName.Domain.Events.Base;
+﻿using BB84.Eventing;
+using BB84.SourceGenerators.Attributes;
 
 namespace DomainName.Application.Events;
 
@@ -9,7 +8,7 @@ namespace DomainName.Application.Events;
 /// </summary>
 /// <param name="text">The text associated with the status change.</param>
 [GenerateToString]
-public partial class StatusChangedEvent(string text) : EventBase
+public partial class StatusChangedEvent(string text) : Event
 {
 	/// <summary>
 	/// Initializes a new instance of the StatusChangedEvent class with the specified status text,

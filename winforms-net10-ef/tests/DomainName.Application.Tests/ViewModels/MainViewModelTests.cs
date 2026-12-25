@@ -1,4 +1,5 @@
-﻿using DomainName.Application.Abstractions.Application.Services;
+﻿using BB84.Eventing;
+
 using DomainName.Application.Abstractions.Services;
 using DomainName.Application.ViewModels;
 

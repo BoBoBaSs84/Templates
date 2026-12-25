@@ -1,4 +1,6 @@
-﻿using DomainName.Application.Abstractions.Application.Services;
+﻿using BB84.Eventing;
+
+using DomainName.Application.Abstractions.Application.Services;
 using DomainName.Application.Abstractions.Infrastructure.Persistence;
 using DomainName.Application.Abstractions.Infrastructure.Services;
 using DomainName.Application.Events;

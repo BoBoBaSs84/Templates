@@ -1,4 +1,4 @@
-﻿using DomainName.Domain.Events.Base;
+﻿using BB84.Eventing;
 
 namespace DomainName.Application.Events;
 
@@ -6,5 +6,5 @@ namespace DomainName.Application.Events;
 /// Represents an event that is triggered when application settings have been changed,
 /// allowing other parts of the application to respond to changes.
 /// </summary>
-public sealed class SettingsChangedEvent : EventBase
+public sealed class SettingsChangedEvent : Event
 { }

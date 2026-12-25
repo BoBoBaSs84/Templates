@@ -1,4 +1,5 @@
-﻿using BB84.SourceGenerators.Commands;
+﻿using BB84.Eventing;
+using BB84.SourceGenerators.Commands;
 
 using DomainName.Application.Abstractions.Application.Services;
 using DomainName.Application.Abstractions.Services;

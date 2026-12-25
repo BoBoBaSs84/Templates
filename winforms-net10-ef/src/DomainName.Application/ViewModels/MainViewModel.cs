@@ -1,8 +1,8 @@
-﻿using BB84.Notifications.Attributes;
+﻿using BB84.Eventing;
+using BB84.Notifications.Attributes;
 using BB84.Notifications.Commands;
 using BB84.Notifications.Interfaces.Commands;
 
-using DomainName.Application.Abstractions.Application.Services;
 using DomainName.Application.Abstractions.Services;
 using DomainName.Application.Enumerators;
 using DomainName.Application.Events;

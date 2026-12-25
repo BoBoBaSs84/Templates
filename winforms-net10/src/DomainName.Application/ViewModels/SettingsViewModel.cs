@@ -1,4 +1,5 @@
-﻿using BB84.Notifications.Attributes;
+﻿using BB84.Eventing;
+using BB84.Notifications.Attributes;
 using BB84.Notifications.Commands;
 using BB84.Notifications.Interfaces.Commands;
 

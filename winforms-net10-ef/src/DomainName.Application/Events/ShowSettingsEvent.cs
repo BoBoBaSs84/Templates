@@ -1,4 +1,4 @@
-﻿using DomainName.Domain.Events.Base;
+﻿using BB84.Eventing;
 
 namespace DomainName.Application.Events;
 
@@ -6,5 +6,5 @@ namespace DomainName.Application.Events;
 /// Represents an event that is triggered when the user wants to show the settings page or
 /// dialog in the application.
 /// </summary>
-public sealed class ShowSettingsEvent : EventBase
+public sealed class ShowSettingsEvent : Event
 { }

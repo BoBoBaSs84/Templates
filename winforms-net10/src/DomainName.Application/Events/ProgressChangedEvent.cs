@@ -1,4 +1,4 @@
-﻿using DomainName.Domain.Events.Base;
+﻿using BB84.Eventing;
 
 namespace DomainName.Application.Events;
 
@@ -6,7 +6,7 @@ namespace DomainName.Application.Events;
 /// Represents an event that indicates a change in progress percentage.
 /// </summary>
 /// <param name="value">The value of progress completed.</param>
-public sealed class ProgressChangedEvent(int value) : EventBase
+public sealed class ProgressChangedEvent(int value) : Event
 {
 	/// <summary>
 	/// Initializes a new instance of the <see cref="ProgressChangedEvent"/> class.

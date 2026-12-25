@@ -1,5 +1,7 @@
 ﻿using System.Diagnostics.CodeAnalysis;
 
+using BB84.Eventing;
+
 using DomainName.Application.Abstractions.Application.Services;
 using DomainName.Application.Services;
 using DomainName.Application.ViewModels;

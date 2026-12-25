@@ -1,4 +1,4 @@
-﻿using DomainName.Events.Base;
+﻿using BB84.Eventing;
 
 namespace DomainName.Events;
 
@@ -7,7 +7,7 @@ namespace DomainName.Events;
 /// </summary>
 /// <param name="message">The message of the exception event.</param>
 /// <param name="exception">The exception itself, if applyable.</param>
-public sealed class ExceptionEvent(string message, Exception? exception) : EventBase
+public sealed class ExceptionEvent(string message, Exception? exception) : Event
 {
 	/// <summary>
 	/// Gets the message of the exception event.

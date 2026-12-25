@@ -3,6 +3,7 @@
     <ManagePackageVersionsCentrally>True</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
+    <PackageVersion Include="BB84.Eventing" Version="1.0.26351.723" />
     <PackageVersion Include="BB84.EntityFrameworkCore.Entities.Abstractions" Version="5.1.1217" />
     <PackageVersion Include="BB84.EntityFrameworkCore.Repositories" Version="5.1.1217" />
     <PackageVersion Include="BB84.EntityFrameworkCore.Repositories.Abstractions" Version="5.1.1217" />

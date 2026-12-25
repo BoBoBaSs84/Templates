@@ -1,4 +1,4 @@
-﻿using DomainName.Domain.Events.Base;
+﻿using BB84.Eventing;
 
 namespace DomainName.Application.Events;
 
@@ -8,7 +8,7 @@ namespace DomainName.Application.Events;
 /// </summary>
 /// <param name="fileName">The name of the file to be saved.</param>
 /// <param name="fileContent">The content of the file to be saved as a byte array.</param>
-public sealed class SaveFileEvent(string fileName, byte[] fileContent) : EventBase
+public sealed class SaveFileEvent(string fileName, byte[] fileContent) : Event
 {
 	/// <summary>
 	/// Gets the name of the file to be saved.

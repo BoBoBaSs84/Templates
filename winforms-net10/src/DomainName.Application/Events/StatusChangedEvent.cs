@@ -1,4 +1,4 @@
-﻿using DomainName.Domain.Events.Base;
+﻿using BB84.Eventing;
 
 namespace DomainName.Application.Events;
 
@@ -6,7 +6,7 @@ namespace DomainName.Application.Events;
 /// Represents an event that is triggered when the status changes.
 /// </summary>
 /// <param name="text">The text associated with the status change.</param>
-public sealed class StatusChangedEvent(string text) : EventBase
+public sealed class StatusChangedEvent(string text) : Event
 {
 	/// <summary>
 	/// Initializes a new instance of the <see cref="StatusChangedEvent"/> class.

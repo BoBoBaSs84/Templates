@@ -1,6 +1,6 @@
-﻿using BB84.SourceGenerators.Attributes;
+﻿using BB84.Eventing;
+using BB84.SourceGenerators.Attributes;
 
-using DomainName.Application.Abstractions.Application.Services;
 using DomainName.Application.Abstractions.Application.ViewModels;
 using DomainName.Application.Abstractions.Infrastructure.Services;
 using DomainName.Application.Abstractions.Services;
