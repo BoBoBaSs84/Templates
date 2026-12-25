@@ -1,23 +1,28 @@
 {
-	"$schema": "http://json.schemastore.org/template",
+	"$schema": "https://json.schemastore.org/template.json",
 	"author": "BoBoBaSs84",
 	"classifications": [
 		"Common",
 		"Console"
 	],
-	"name": "BB84 - Command line console application.",
-	"description": "The command line console application template (Net8.0). Unit test project included.",
+	"name": "BB84 - Command Line Application .Net10",
+	"description": "The command line application template (.Net 10.0), based on Spectre.Console.Cli. A unit test project is included.",
 	"identity": "BB84.Net.Console.Cli",
-	"groupIdentity": "BB84.Net.Console",
 	"shortName": "bb84-console-cli",
 	"tags": {
 		"language": "C#",
-		"type": "project",
-		"platform": "net8.0",
-		"framework": "windows"
+		"type": "solution"
 	},
 	"sourceName": "DomainName",
 	"preferNameDirectory": true,
+	"symbols": {
+		"skipRestore": {
+			"type": "parameter",
+			"datatype": "bool",
+			"description": "If specified, skips the automatic restore of the solution on create.",
+			"defaultValue": "false"
+		}
+	},
 	"sources": [
 		{
 			"source": "./",
@@ -27,14 +32,31 @@
 				"**/[Bb]in/**",
 				"**/[Oo]bj/**",
 				".template.config/**/*",
-				".vs/**/*",
+				"**/.vs/**",
+				"**/TestResults/**",
 				"**/*.filelist",
 				"**/*.user",
 				"**/*.lock.json",
-				"**/.git/**",
-				"*.nuspec",
-				"**/node_modules/**"
+				"**/.git/**"
 			]
+		}
+	],
+	"primaryOutputs": [
+		{
+			"path": "DomainName.slnx"
+		}
+	],
+	"postActions": [
+		{
+			"condition": "(!skipRestore)",
+			"description": "Restore NuGet packages required by this solution.",
+			"manualInstructions": [
+				{
+					"text": "Run 'dotnet restore'"
+				}
+			],
+			"actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+			"continueOnError": true
 		}
 	]
 }
