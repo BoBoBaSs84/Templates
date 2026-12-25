@@ -4,6 +4,7 @@
     <CentralPackageTransitivePinningEnabled>True</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
+    <PackageVersion Include="BB84.Eventing" Version="1.0.26351.723" />
     <PackageVersion Include="BB84.EntityFrameworkCore.Entities" Version="5.1.1217" />
     <PackageVersion Include="BB84.EntityFrameworkCore.Repositories.Abstractions" Version="5.1.1217" />
     <PackageVersion Include="BB84.EntityFrameworkCore.Repositories.SqlServer" Version="5.1.1217" />
@@ -16,6 +17,6 @@
     <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="10.0.16" />
     <PackageVersion Include="Microsoft.Extensions.Logging.EventLog" Version="10.0.16" />
     <PackageVersion Include="Moq" Version="4.21.0" />
-    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
   </ItemGroup>
 </Project>

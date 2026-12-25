@@ -1,6 +1,6 @@
-﻿using BB84.WinForms.Extensions;
+﻿using BB84.Eventing;
+using BB84.WinForms.Extensions;
 
-using DomainName.Application.Abstractions.Application.Services;
 using DomainName.Application.Abstractions.Services;
 using DomainName.Application.Enumerators;
 using DomainName.Application.Events;

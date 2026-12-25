@@ -1,4 +1,4 @@
-﻿using DomainName.Domain.Events.Base;
+﻿using BB84.Eventing;
 
 namespace DomainName.Application.Events;
 
@@ -7,5 +7,5 @@ namespace DomainName.Application.Events;
 /// typically after a language change or other significant setting change that requires
 /// a restart to take effect.
 /// </summary>
-public sealed class RestartRequestedEvent : EventBase
+public sealed class RestartRequestedEvent : Event
 { }

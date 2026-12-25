@@ -1,7 +1,8 @@
 ﻿using System.Globalization;
 using System.Windows;
 
-using DomainName.Application.Abstractions.Application.Services;
+using BB84.Eventing;
+
 using DomainName.Application.Abstractions.Infrastructure.Services;
 using DomainName.Application.Enumerators;
 using DomainName.Application.Events;

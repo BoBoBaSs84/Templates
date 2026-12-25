@@ -5,6 +5,7 @@
 	  <None Remove="Abstractions\Presentation\**" />
 	</ItemGroup>
 	<ItemGroup>
+		<PackageReference Include="BB84.Eventing" />
 		<PackageReference Include="BB84.Extensions" />
 		<PackageReference Include="BB84.SourceGenerators">
 		  <PrivateAssets>all</PrivateAssets>

@@ -1,5 +1,7 @@
 ﻿using System.Globalization;
 
+using BB84.Eventing;
+
 using DomainName.Application.Abstractions.Application.Services;
 using DomainName.Application.Abstractions.Infrastructure.Services;
 using DomainName.Application.Events;

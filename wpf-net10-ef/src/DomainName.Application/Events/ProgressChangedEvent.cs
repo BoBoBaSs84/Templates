@@ -1,6 +1,5 @@
-﻿using BB84.SourceGenerators.Attributes;
-
-using DomainName.Domain.Events.Base;
+﻿using BB84.Eventing;
+using BB84.SourceGenerators.Attributes;
 
 namespace DomainName.Application.Events;
 
@@ -9,7 +8,7 @@ namespace DomainName.Application.Events;
 /// </summary>
 /// <param name="value">The value of progress completed.</param>
 [GenerateToString]
-public sealed partial class ProgressChangedEvent(int value) : EventBase
+public sealed partial class ProgressChangedEvent(int value) : Event
 {
 	/// <summary>
 	/// Initializes a new instance of the <see cref="ProgressChangedEvent"/> class.

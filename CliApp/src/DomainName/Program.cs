@@ -1,3 +1,5 @@
+using BB84.Eventing;
+
 using DomainName.Abstractions.Services;
 using DomainName.Common;
 using DomainName.Events;
