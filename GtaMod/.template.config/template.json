@@ -1,24 +1,29 @@
 {
-	"$schema": "http://json.schemastore.org/template",
+	"$schema": "https://json.schemastore.org/template.json",
 	"author": "BoBoBaSs84",
 	"classifications": [
 		"Common",
 		"Library",
 		"GTA"
 	],
-	"name": "BB84 - Grand theft auto modification template.",
-	"description": "The Grand theft auto modification template (.Net48). Unit test projects not included.",
+	"name": "BB84 - GTA Modification Library .Net48",
+	"description": "The Grand Theft Auto modification template (.Net 4.8), based on ScriptHookVDotNet. Unit test projects are not included.",
 	"identity": "BB84.Net.Class.Library.GTA",
-	"groupIdentity": "BB84.Net.Class.Library",
 	"shortName": "bb84-classlib-gta",
 	"tags": {
 		"language": "C#",
-		"type": "project",
-		"platform": "net48",
-		"framework": "windows"
+		"type": "solution"
 	},
 	"sourceName": "DomainName",
 	"preferNameDirectory": true,
+	"symbols": {
+		"skipRestore": {
+			"type": "parameter",
+			"datatype": "bool",
+			"description": "If specified, skips the automatic restore of the solution on create.",
+			"defaultValue": "false"
+		}
+	},
 	"sources": [
 		{
 			"source": "./",
@@ -28,14 +33,31 @@
 				"**/[Bb]in/**",
 				"**/[Oo]bj/**",
 				".template.config/**/*",
-				".vs/**/*",
+				"**/.vs/**",
+				"**/TestResults/**",
 				"**/*.filelist",
 				"**/*.user",
 				"**/*.lock.json",
-				"**/.git/**",
-				"*.nuspec",
-				"**/node_modules/**"
+				"**/.git/**"
 			]
+		}
+	],
+	"primaryOutputs": [
+		{
+			"path": "DomainName.slnx"
+		}
+	],
+	"postActions": [
+		{
+			"condition": "(!skipRestore)",
+			"description": "Restore NuGet packages required by this solution.",
+			"manualInstructions": [
+				{
+					"text": "Run 'dotnet restore'"
+				}
+			],
+			"actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+			"continueOnError": true
 		}
 	]
 }

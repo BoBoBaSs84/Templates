@@ -1,22 +1,29 @@
 {
-	"$schema": "http://json.schemastore.org/template",
+	"$schema": "https://json.schemastore.org/template.json",
 	"author": "BoBoBaSs84",
 	"classifications": [
 		"Desktop",
-		"Windows"
+		"Windows",
+		"WinForms"
 	],
 	"name": "BB84 - WinForms Application .Net48",
-	"description": "The Windows Forms Application Template (.Net 4.8). Unit test project are included and the project is structured into concentric layers, resembling the layers of an onion",
+	"description": "The Windows Forms application template (.Net 4.8). Unit test projects are included. The project is structured into concentric layers, resembling the layers of an onion.",
 	"identity": "BB84.WinForms.App.Net48",
 	"shortName": "bb84-winforms-net48",
 	"tags": {
 		"language": "C#",
-		"type": "project",
-		"platform": "net48",
-		"framework": "windows"
+		"type": "solution"
 	},
 	"sourceName": "DomainName",
 	"preferNameDirectory": true,
+	"symbols": {
+		"skipRestore": {
+			"type": "parameter",
+			"datatype": "bool",
+			"description": "If specified, skips the automatic restore of the solution on create.",
+			"defaultValue": "false"
+		}
+	},
 	"sources": [
 		{
 			"source": "./",
@@ -26,14 +33,31 @@
 				"**/[Bb]in/**",
 				"**/[Oo]bj/**",
 				".template.config/**/*",
-				".vs/**/*",
+				"**/.vs/**",
+				"**/TestResults/**",
 				"**/*.filelist",
 				"**/*.user",
 				"**/*.lock.json",
-				"**/.git/**",
-				"*.nuspec",
-				"**/node_modules/**"
+				"**/.git/**"
 			]
+		}
+	],
+	"primaryOutputs": [
+		{
+			"path": "DomainName.slnx"
+		}
+	],
+	"postActions": [
+		{
+			"condition": "(!skipRestore)",
+			"description": "Restore NuGet packages required by this solution.",
+			"manualInstructions": [
+				{
+					"text": "Run 'dotnet restore'"
+				}
+			],
+			"actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+			"continueOnError": true
 		}
 	]
 }
